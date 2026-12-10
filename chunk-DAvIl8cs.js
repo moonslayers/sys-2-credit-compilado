@@ -1,0 +1,1 @@
+function n(t){return typeof t=="string"?t.trim().length>0:!!t}export{n};
