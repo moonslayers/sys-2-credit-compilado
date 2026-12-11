@@ -1,1 +1,0 @@
-import'./main-CEDSQML6.js';var n=[{path:"",loadComponent:()=>import('./chunk-Co0QiuR-.js').then(o=>o.ComprobacionesCiudadanoComponent)},{path:"nueva",loadComponent:()=>import('./chunk-D_P8jHCn.js').then(o=>o.ComprobacionUploadComponent)},{path:"detalle/:id",loadComponent:()=>import('./chunk-C56DTnj-.js').then(o=>o.ComprobacionDetalleComponent)}];export{n as comprobacionesRoutes};
