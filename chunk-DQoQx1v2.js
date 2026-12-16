@@ -1,0 +1,1 @@
+import {v}from'./chunk-DS6r6CnF.js';import {a8 as Um,a9 as oe}from'./main-KGPLWU3K.js';var m=(()=>{class t extends v{constructor(){super(...arguments),this.model="etnias",this.columns=["nombre"];}static{this.\u0275fac=(()=>{let e;return function(n){return (e||(e=Um(t)))(n||t)}})();}static{this.\u0275prov=oe({token:t,factory:t.\u0275fac,providedIn:"any"});}}return t})();export{m};
