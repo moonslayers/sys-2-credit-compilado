@@ -1,0 +1,1 @@
+import {r as rE,a as an,M as Mp}from'./main-JRPDJU2O.js';var s=(()=>{class e{static{this.\u0275fac=function(t){return new(t||e)};}static{this.\u0275cmp=rE({type:e,selectors:[["app-informes"]],decls:1,vars:0,template:function(t,m){t&1&&Mp(0,"router-outlet");},dependencies:[an],encapsulation:2,changeDetection:1});}}return e})();export{s as InformesComponent};
