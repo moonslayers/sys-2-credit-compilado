@@ -1,1 +1,0 @@
-import {r as rE,a as an,M as Mp}from'./main-RXR5KNDB.js';var a=(()=>{class e{static{this.\u0275fac=function(t){return new(t||e)};}static{this.\u0275cmp=rE({type:e,selectors:[["app-creditos"]],decls:1,vars:0,template:function(t,c){t&1&&Mp(0,"router-outlet");},dependencies:[an],encapsulation:2,changeDetection:1});}}return e})();export{a as CreditosComponent};
