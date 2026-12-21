@@ -1,1 +1,0 @@
-import'./main-GOUCYOML.js';var n=[{path:"",loadComponent:()=>import('./chunk-1FYwtUmR.js').then(o=>o.ComprobacionesCiudadanoComponent)},{path:"nueva",loadComponent:()=>import('./chunk-CxwMN-Um.js').then(o=>o.ComprobacionUploadComponent)},{path:"detalle/:id",loadComponent:()=>import('./chunk-CxzndNDu.js').then(o=>o.ComprobacionDetalleComponent)}];export{n as comprobacionesRoutes};
