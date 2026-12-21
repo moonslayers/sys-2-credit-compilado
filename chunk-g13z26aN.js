@@ -1,0 +1,1 @@
+var n=[{valor:"INNE",etiqueta:"INE"},{valor:"LICENCIA DE MANEJO",etiqueta:"Licencia de manejo"},{valor:"PASAPORTE MEXICANO",etiqueta:"Pasaporte mexicano"},{valor:"OTRO",etiqueta:"Otro"}];function a(e){if(e==null||e==="")return "";let t=n.find(i=>i.valor===e);return t?t.etiqueta:e}export{a};
