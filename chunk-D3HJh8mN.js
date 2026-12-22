@@ -1,1 +1,0 @@
-import'./main-MTEAM7RU.js';var n=[{path:"",loadComponent:()=>import('./chunk-CTL8nkrU.js').then(o=>o.ComprobacionesCiudadanoComponent)},{path:"nueva",loadComponent:()=>import('./chunk-DWEbfnt4.js').then(o=>o.ComprobacionUploadComponent)},{path:"detalle/:id",loadComponent:()=>import('./chunk-mogiBM-m.js').then(o=>o.ComprobacionDetalleComponent)}];export{n as comprobacionesRoutes};
