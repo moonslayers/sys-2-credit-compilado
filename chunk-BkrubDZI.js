@@ -1,0 +1,1 @@
+var e=[{value:"PROPIA_PAGADA",label:"Propia (pagada)"},{value:"PROPIA_CREDITO_HIPOTECARIO_VIGENTE",label:"Propia (con cr\xE9dito hipotecario vigente)"},{value:"RENTADA_ARRENDADA",label:"Rentada / Arrendada"},{value:"PRESTADA",label:"Prestada (por familiares, amigos o empresa)"}];e.map(a=>a.value);var l=[{value:"SI",label:"S\xED"},{value:"NO",label:"No"}];export{e,l};
