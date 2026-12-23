@@ -1,0 +1,1 @@
+function n(e){return e?.es_coordinador===true}export{n};

@@ -1,1 +1,0 @@
-function e$1(n){let o=n?.tipos_usuarios?.rango;return typeof o=="number"&&o<=100}export{e$1 as e};
