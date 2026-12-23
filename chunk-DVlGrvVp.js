@@ -1,1 +1,0 @@
-import'./main-CYS32QU6.js';var n=[{path:"",loadComponent:()=>import('./chunk-SZaRzb3h.js').then(o=>o.ComprobacionesCoordinadorComponent)},{path:"detalle/:id",loadComponent:()=>import('./chunk-CkEmt_VB.js').then(o=>o.ComprobacionCoordinadorDetalleComponent)}];export{n as comprobacionesCoordinadorRoutes};
