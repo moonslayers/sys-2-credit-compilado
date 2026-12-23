@@ -1,1 +1,0 @@
-import {v}from'./chunk-4CMpnm1Z.js';import {ab as Wm,ac as ie}from'./main-NSY67EF4.js';var m=(()=>{class t extends v{constructor(){super(...arguments),this.model="etnias",this.columns=["nombre"];}static{this.\u0275fac=(()=>{let e;return function(n){return (e||(e=Wm(t)))(n||t)}})();}static{this.\u0275prov=ie({token:t,factory:t.\u0275fac,providedIn:"any"});}}return t})();export{m};
