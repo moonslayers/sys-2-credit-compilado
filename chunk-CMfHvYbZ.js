@@ -1,1 +1,0 @@
-import'./main-KHJVIUVU.js';var n=[{path:"",loadComponent:()=>import('./chunk-UzxkLMZ1.js').then(o=>o.ComprobacionesCiudadanoComponent)},{path:"nueva",loadComponent:()=>import('./chunk-ChEwiRcV.js').then(o=>o.ComprobacionUploadComponent)},{path:"detalle/:id",loadComponent:()=>import('./chunk-B0IZyXBm.js').then(o=>o.ComprobacionDetalleComponent)}];export{n as comprobacionesRoutes};
