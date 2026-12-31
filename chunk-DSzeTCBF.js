@@ -1,0 +1,1 @@
+function n$1(e){return e?.es_coordinador===true}export{n$1 as n};
